@@ -1,6 +1,22 @@
 {
   "notices": [
     {
+      "id": "3",
+      "date": "2026-12-30",
+      "title_bn": "জানুয়ারিতে আসছে নতুন আপডেট",
+      "title_en": "New update coming in January",
+      "body_bn": "হরে কৃষ্ণ। অ্যাপটি ব্যবহার করার জন্য আপনাকে আন্তরিক ধন্যবাদ।\n\nআমরা অ্যাপটিকে আরও সুন্দর ও পূর্ণাঙ্গ করার কাজ করছি। ২০২৭ সালের জানুয়ারি মাসের মধ্যেই নতুন আপডেট নিয়ে আসব। আপনাদের কাছে বিনীত অনুরোধ, আমাদের এই সময়টুকু দিয়ে সহযোগিতা করুন।\n\nনতুন আপডেটে যা থাকছে:\n\n📅 দুই মতের একাদশী ও পারণের সময়: গৌড়ীয় বৈষ্ণব (ইসকন) মত এবং স্মার্ত মত। আপনি যে মত মানেন, সেটিই বেছে নিতে পারবেন।\n\n📖 দুই মতের শাস্ত্রীয় ও পৌরাণিক ব্যাখ্যা।\n\n📿 প্রতিটি একাদশীর শাস্ত্রীয় ও পৌরাণিক ব্যাখ্যা।\n\n🌐 তিনটি ভাষা: বাংলা, ইংরেজি ও হিন্দি।\n\n🎙️ ভয়েস সহকারী: মুখে বললেই অ্যাপের কিছু কিছু কাজ নিজে থেকে হয়ে যাবে।\n\n🎁 আরও কিছু চমক, যা আপডেট এলেই দেখতে পাবেন।\n\nবর্তমান অ্যাপে গৌড়ীয় বৈষ্ণব (ইসকন) মতের একাদশী ও পারণের সময় দেখানো হয়। নতুন আপডেট এলে Play Store থেকে অ্যাপটি আপডেট করে নিলেই সব নতুন সুবিধা পাবেন।\n\nআমাদের সঙ্গে থাকার জন্য কৃতজ্ঞতা। হরে কৃষ্ণ 🙏",
+      "body_en": "Hare Krishna. Thank you sincerely for using this app.\n\nWe are working to make the app better and more complete, and we will bring you a new update within January 2027. We humbly ask for your patience and support until then.\n\nWhat the new update will bring:\n\n📅 Ekadashi and Parana times in two traditions: Gaudiya Vaishnava (ISKCON) and Smarta. You can choose the one you follow.\n\n📖 Scriptural and Puranic explanations of both traditions.\n\n📿 The scriptural and Puranic explanation of every Ekadashi.\n\n🌐 Three languages: Bengali, English and Hindi.\n\n🎙️ A voice assistant: just speak, and the app will do some tasks for you.\n\n🎁 A few more surprises, which you will see when the update arrives.\n\nThe current app shows Ekadashi and Parana times in the Gaudiya Vaishnava (ISKCON) tradition. When the new update arrives, simply update the app from the Play Store to get everything new.\n\nWe are grateful to have you with us. Hare Krishna 🙏",
+      "images": [
+        "https://raw.githubusercontent.com/sajalscb/ekadashi-notices/main/update-2027-1.jpg",
+        "https://raw.githubusercontent.com/sajalscb/ekadashi-notices/main/update-2027-2.jpg",
+        "https://raw.githubusercontent.com/sajalscb/ekadashi-notices/main/update-2027-3.jpg",
+        "https://raw.githubusercontent.com/sajalscb/ekadashi-notices/main/update-2027-4.jpg",
+        "https://raw.githubusercontent.com/sajalscb/ekadashi-notices/main/update-2027-5.jpg"
+      ],
+      "expires": "2027-01-31"
+    },
+    {
       "id": "2",
       "date": "2026-09-26",
       "title_bn": "হরে কৃষ্ণ",
@@ -10,8 +26,7 @@
       "images": [
         "https://github.com/sajalscb/ekadashi-notices/blob/main/Ekadashi_Alarm_Cover%E0%A7%A7.png?raw=true",
         "https://github.com/sajalscb/ekadashi-notices/blob/main/WhatsApp%20Image%202026-09-20%20at%208.32.51%20PM.jpeg?raw=true",
-        
-      "https://github.com/sajalscb/ekadashi-notices/blob/main/ChatGPT%20Image%20Sep%2016,%202026,%2010_05_54%20AM.png?raw=true"
+        "https://github.com/sajalscb/ekadashi-notices/blob/main/ChatGPT%20Image%20Sep%2016,%202026,%2010_05_54%20AM.png?raw=true"
       ],
       "expires": ""
     }
