@@ -1,0 +1,1299 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "base": "https://raw.githubusercontent.com/sajalscb/ekadashi-notices/main/share/",
+  "rotate": "yearly",
+  "tradition": {
+    "vaishnava": {
+      "bn": "বৈষ্ণব মত",
+      "hi": "वैष्णव मत",
+      "en": "Vaishnava"
+    },
+    "smarta": {
+      "bn": "স্মার্ত মত",
+      "hi": "स्मार्त मत",
+      "en": "Smarta"
+    }
+  },
+  "disclaimer": {
+    "bn": "পৌরাণিক কাহিনি অবলম্বনে কল্পিত চিত্র",
+    "hi": "पौराणिक कथा पर आधारित काल्पनिक चित्र",
+    "en": "An imagined depiction based on the Puranic story"
+  },
+  "ekadashi": [
+    {
+      "key": "utpanna",
+      "folder": "01_utpanna",
+      "name": {
+        "bn": "উৎপন্না একাদশী",
+        "hi": "उत्पन्ना एकादशी",
+        "en": "Utpanna Ekadashi"
+      },
+      "match": [
+        "Utpanna Ekadasi",
+        "Utpanna"
+      ],
+      "vaishnava": [
+        {
+          "file": "01_utpanna/vaishnava/utpanna_vaishnava_01_devi-appears.webp",
+          "caption": {
+            "bn": "একাদশী দেবী মুর দানবের হাত থেকে শ্রীবিষ্ণুকে রক্ষা করছেন",
+            "hi": "एकादशी देवी मुर दैत्य से श्रीविष्णु की रक्षा कर रही हैं",
+            "en": "Ekadashi Devi protects Lord Vishnu from the demon Mura"
+          }
+        },
+        {
+          "file": "01_utpanna/vaishnava/utpanna_vaishnava_18_the-boon.webp",
+          "caption": {
+            "bn": "প্রসন্ন শ্রীবিষ্ণু একাদশী দেবীকে বর দিচ্ছেন",
+            "hi": "प्रसन्न श्रीविष्णु एकादशी देवी को वरदान दे रहे हैं",
+            "en": "Pleased, Lord Vishnu grants a boon to Ekadashi Devi"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "01_utpanna/smarta/utpanna_smarta_01_mahashakti-appears.webp",
+          "caption": {
+            "bn": "শ্রীবিষ্ণুর মহাশক্তি মুর দানবের হাত থেকে তাঁকে রক্ষা করছেন",
+            "hi": "श्रीविष्णु की महाशक्ति मुर दैत्य से उनकी रक्षा कर रही हैं",
+            "en": "Lord Vishnu's Mahashakti protects Him from the demon Mura"
+          }
+        },
+        {
+          "file": "01_utpanna/smarta/utpanna_smarta_13_naming-ekadashi.webp",
+          "caption": {
+            "bn": "ভগবান পিতার স্নেহে দেবীর নাম দিচ্ছেন একাদশী",
+            "hi": "भगवान पिता के स्नेह से देवी का नाम एकादशी रख रहे हैं",
+            "en": "With a father's love, the Lord names the goddess Ekadashi"
+          }
+        }
+      ]
+    },
+    {
+      "key": "mokshada",
+      "folder": "02_mokshada",
+      "name": {
+        "bn": "মোক্ষদা একাদশী",
+        "hi": "मोक्षदा एकादशी",
+        "en": "Mokshada Ekadashi"
+      },
+      "match": [
+        "Moksada Ekadasi",
+        "Mokshada"
+      ],
+      "vaishnava": [
+        {
+          "file": "02_mokshada/vaishnava/mokshada_vaishnava_01_ancestors-freed.webp",
+          "caption": {
+            "bn": "পুত্রের ব্রতের পুণ্যে মুক্ত পিতৃপুরুষেরা দিব্যলোকে যাচ্ছেন",
+            "hi": "पुत्र के व्रत के पुण्य से मुक्त होकर पितर दिव्यलोक जा रहे हैं",
+            "en": "Freed by their son's vow, the ancestors rise to the divine realm"
+          }
+        },
+        {
+          "file": "02_mokshada/vaishnava/mokshada_vaishnava_16_the-sage-teaches.webp",
+          "caption": {
+            "bn": "মুনি রাজাকে এই একাদশীর ব্রত শেখাচ্ছেন",
+            "hi": "मुनि राजा को इस एकादशी का व्रत सिखा रहे हैं",
+            "en": "A sage teaches the king this Ekadashi vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "02_mokshada/smarta/mokshada_smarta_01_father-to-heaven.webp",
+          "caption": {
+            "bn": "পরিবারের ব্রতের পুণ্যে পিতা আনন্দে স্বর্গে যাচ্ছেন",
+            "hi": "परिवार के व्रत के पुण्य से पिता आनंद से स्वर्ग जा रहे हैं",
+            "en": "By the family's vow, the father joyfully goes to heaven"
+          }
+        },
+        {
+          "file": "02_mokshada/smarta/mokshada_smarta_17_family-keeps-the-vow.webp",
+          "caption": {
+            "bn": "রাজা, রানি ও পুত্র একসঙ্গে একাদশী ব্রত পালন করছেন",
+            "hi": "राजा, रानी और पुत्र साथ मिलकर एकादशी व्रत कर रहे हैं",
+            "en": "The king, queen and son keep the Ekadashi vow together"
+          }
+        }
+      ]
+    },
+    {
+      "key": "saphala",
+      "folder": "03_saphala",
+      "name": {
+        "bn": "সফলা একাদশী",
+        "hi": "सफला एकादशी",
+        "en": "Saphala Ekadashi"
+      },
+      "match": [
+        "Saphala Ekadasi",
+        "Saphala"
+      ],
+      "vaishnava": [
+        {
+          "file": "03_saphala/vaishnava/saphala_vaishnava_01_vishnu-comes-at-sunrise.webp",
+          "caption": {
+            "bn": "ফল নিবেদন করা লুম্পককে কৃপা করতে ভগবান বিষ্ণু এসেছেন",
+            "hi": "फल अर्पित करने वाले लुम्पक पर कृपा करने के लिए भगवान विष्णु आए हैं",
+            "en": "Lord Vishnu comes to bless Lumpaka, who offered Him fruits"
+          }
+        },
+        {
+          "file": "03_saphala/vaishnava/saphala_vaishnava_13_fruits-for-hari.webp",
+          "caption": {
+            "bn": "ক্ষুধার্ত লুম্পক চোখের জলে সব ফল শ্রীহরিকে নিবেদন করছে",
+            "hi": "भूखा लुम्पक आँसुओं के साथ सारे फल श्रीहरि को अर्पित कर रहा है",
+            "en": "Hungry Lumpaka tearfully offers all his fruits to Sri Hari"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "03_saphala/smarta/saphala_smarta_01_divine-horse-at-dawn.webp",
+          "caption": {
+            "bn": "লুম্পকের কাছে স্বর্গ থেকে দিব্য অশ্ব ও রাজসামগ্রী এসেছে",
+            "hi": "लुम्पक के पास स्वर्ग से दिव्य अश्व और राजसी सामग्री आई है",
+            "en": "A divine horse and royal gifts arrive from heaven for Lumpaka"
+          }
+        },
+        {
+          "file": "03_saphala/smarta/saphala_smarta_13_offering-and-vigil.webp",
+          "caption": {
+            "bn": "শ্রীহরিকে ফল নিবেদন করে লুম্পক সারা রাত জেগে আছে",
+            "hi": "श्रीहरि को फल अर्पित कर लुम्पक रात भर जाग रहा है",
+            "en": "After offering fruits to Sri Hari, Lumpaka keeps vigil all night"
+          }
+        }
+      ]
+    },
+    {
+      "key": "putrada",
+      "folder": "04_putrada",
+      "name": {
+        "bn": "পুত্রদা একাদশী",
+        "hi": "पुत्रदा एकादशी",
+        "en": "Putrada Ekadashi"
+      },
+      "match": [
+        "Putrada Ekadasi",
+        "Pausha Putrada"
+      ],
+      "vaishnava": [
+        {
+          "file": "04_putrada/vaishnava/putrada_vaishnava_01_the-lord-gives-a-son.webp",
+          "caption": {
+            "bn": "ভগবান বিষ্ণুর কৃপায় রাজা-রানির কোলে পুত্র এসেছে",
+            "hi": "भगवान विष्णु की कृपा से राजा-रानी की गोद में पुत्र आया है",
+            "en": "By Lord Vishnu's grace, a son is born to the king and queen"
+          }
+        },
+        {
+          "file": "04_putrada/vaishnava/putrada_vaishnava_14_teaching-the-vow.webp",
+          "caption": {
+            "bn": "পুত্রপ্রার্থী রাজাকে মুনি এই একাদশীর ব্রত শেখাচ্ছেন",
+            "hi": "पुत्र चाहने वाले राजा को मुनि इस एकादशी का व्रत सिखा रहे हैं",
+            "en": "A sage teaches this Ekadashi vow to the king who longs for a son"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "04_putrada/smarta/putrada_smarta_01_blessed-with-a-prince.webp",
+          "caption": {
+            "bn": "বহু আশার রাজপুত্র জন্মেছে, রাজা-রানি ও নগর আনন্দে মেতেছে",
+            "hi": "बहुप्रतीक्षित राजकुमार का जन्म हुआ, राजा-रानी और नगर आनंद में हैं",
+            "en": "The long-awaited prince is born; the king, queen and city rejoice"
+          }
+        },
+        {
+          "file": "04_putrada/smarta/putrada_smarta_14_blessing-of-vishvedevas.webp",
+          "caption": {
+            "bn": "বিশ্বেদেবগণ রাজাকে পুত্রলাভের আশীর্বাদ দিচ্ছেন",
+            "hi": "विश्वेदेव राजा को पुत्र प्राप्ति का आशीर्वाद दे रहे हैं",
+            "en": "The Vishvedevas bless the king that he will have a son"
+          }
+        }
+      ]
+    },
+    {
+      "key": "shattila",
+      "folder": "05_shattila",
+      "name": {
+        "bn": "ষট্তিলা একাদশী",
+        "hi": "षट्तिला एकादशी",
+        "en": "Shattila Ekadashi"
+      },
+      "match": [
+        "Sat-tila Ekadasi",
+        "Shattila"
+      ],
+      "vaishnava": [
+        {
+          "file": "05_shattila/vaishnava/shattila_vaishnava_01_the-house-fills-with-plenty.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে ব্রাহ্মণীর শূন্য ঘর ধনধান্যে ভরে উঠেছে",
+            "hi": "व्रत के पुण्य से ब्राह्मणी का खाली घर धन-धान्य से भर गया",
+            "en": "By the vow, the Brahmin woman's empty home fills with plenty"
+          }
+        },
+        {
+          "file": "05_shattila/vaishnava/shattila_vaishnava_07_mendicant-at-the-door.webp",
+          "caption": {
+            "bn": "ভিক্ষুকবেশী ভগবান ব্রাহ্মণীর দরজায় ভিক্ষা চাইছেন",
+            "hi": "भिक्षुक वेश में भगवान ब्राह्मणी के द्वार पर भिक्षा माँग रहे हैं",
+            "en": "The Lord, disguised as a mendicant, begs at the Brahmin woman's door"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "05_shattila/smarta/shattila_smarta_01_plenty-by-the-vow.webp",
+          "caption": {
+            "bn": "ব্রতের প্রসাদে ব্রাহ্মণীর ঘর ধনধান্যে পূর্ণ",
+            "hi": "व्रत के प्रसाद से ब्राह्मणी का घर धन-धान्य से भरा है",
+            "en": "By the grace of the vow, the Brahmin woman's home is full of plenty"
+          }
+        },
+        {
+          "file": "05_shattila/smarta/shattila_smarta_07_a-beggar-asks.webp",
+          "caption": {
+            "bn": "ভিক্ষুকবেশী ভগবান ব্রাহ্মণীর কাছে ভিক্ষা চাইছেন",
+            "hi": "भिक्षुक वेश में भगवान ब्राह्मणी से भिक्षा माँग रहे हैं",
+            "en": "The Lord, disguised as a beggar, asks the Brahmin woman for alms"
+          }
+        }
+      ]
+    },
+    {
+      "key": "jaya",
+      "folder": "06_jaya",
+      "name": {
+        "bn": "জয়া একাদশী",
+        "hi": "जया एकादशी",
+        "en": "Jaya Ekadashi"
+      },
+      "match": [
+        "Bhaimi Ekadasi",
+        "Jaya"
+      ],
+      "vaishnava": [
+        {
+          "file": "06_jaya/vaishnava/jaya_vaishnava_01_freed-at-dawn.webp",
+          "caption": {
+            "bn": "ভগবানের কৃপায় দ্বাদশীর ভোরে দম্পতি পিশাচ-দশা থেকে মুক্ত হয়েছেন",
+            "hi": "भगवान की कृपा से द्वादशी की भोर में दंपति पिशाच योनि से मुक्त हुए",
+            "en": "By the Lord's grace, the couple is freed from their ghostly form at dawn"
+          }
+        },
+        {
+          "file": "06_jaya/vaishnava/jaya_vaishnava_13_awake-all-night.webp",
+          "caption": {
+            "bn": "শীতের রাতে দুজন একে অপরকে জড়িয়ে সারা রাত জেগে আছেন",
+            "hi": "सर्दी की रात में दोनों एक-दूसरे से लिपटकर रात भर जाग रहे हैं",
+            "en": "On a cold night, the two hold each other and stay awake till dawn"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "06_jaya/smarta/jaya_smarta_01_restored-by-the-vow.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে দম্পতি আবার দিব্য রূপ ফিরে পেয়েছেন",
+            "hi": "व्रत के प्रभाव से दंपति को फिर से दिव्य रूप मिला",
+            "en": "By the vow, the couple regains their divine form"
+          }
+        },
+        {
+          "file": "06_jaya/smarta/jaya_smarta_13_sleepless-night.webp",
+          "caption": {
+            "bn": "শীতের রাতে দুজন জড়াজড়ি করে সারা রাত জেগে আছেন",
+            "hi": "सर्दी की रात में दोनों एक-दूसरे से सटकर रात भर जाग रहे हैं",
+            "en": "On a cold night, the two huddle together and stay awake till dawn"
+          }
+        }
+      ]
+    },
+    {
+      "key": "vijaya",
+      "folder": "07_vijaya",
+      "name": {
+        "bn": "বিজয়া একাদশী",
+        "hi": "विजया एकादशी",
+        "en": "Vijaya Ekadashi"
+      },
+      "match": [
+        "Vijaya Ekadasi",
+        "Vijaya"
+      ],
+      "vaishnava": [
+        {
+          "file": "07_vijaya/vaishnava/vijaya_vaishnava_01_rama-worships-the-kalasha.webp",
+          "caption": {
+            "bn": "একাদশীতে সাগরতীরে শ্রীরামচন্দ্র কলসের পূজা করছেন",
+            "hi": "एकादशी के दिन समुद्र तट पर श्रीरामचंद्र कलश की पूजा कर रहे हैं",
+            "en": "On Ekadashi, Sri Ramachandra worships the sacred pot on the seashore"
+          }
+        },
+        {
+          "file": "07_vijaya/vaishnava/vijaya_vaishnava_09_sage-welcomes-rama.webp",
+          "caption": {
+            "bn": "শ্রীরাম বিনয়ে মুনির কাছে সাগর পারের উপায় জানতে চাইছেন",
+            "hi": "श्रीराम विनम्रता से मुनि से समुद्र पार करने का उपाय पूछ रहे हैं",
+            "en": "Sri Rama humbly asks the sage how to cross the ocean"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "07_vijaya/smarta/vijaya_smarta_01_pot-worship-by-the-sea.webp",
+          "caption": {
+            "bn": "একাদশীতে সাগরতীরে শ্রীরাম কলসের পূজা করছেন",
+            "hi": "एकादशी के दिन समुद्र तट पर श्रीराम कलश की पूजा कर रहे हैं",
+            "en": "On Ekadashi, Sri Rama worships the sacred pot on the seashore"
+          }
+        },
+        {
+          "file": "07_vijaya/smarta/vijaya_smarta_09_sage-asks-rama.webp",
+          "caption": {
+            "bn": "মুনির প্রশ্নে শ্রীরাম বিনয়ে উপায় চাইছেন",
+            "hi": "मुनि के पूछने पर श्रीराम विनम्रता से उपाय माँग रहे हैं",
+            "en": "Asked by the sage, Sri Rama humbly seeks a way forward"
+          }
+        }
+      ]
+    },
+    {
+      "key": "amalaki",
+      "folder": "08_amalaki",
+      "name": {
+        "bn": "আমলকী একাদশী",
+        "hi": "आमलकी एकादशी",
+        "en": "Amalaki Ekadashi"
+      },
+      "match": [
+        "Amalaki vrata Ekadasi",
+        "Amalaki"
+      ],
+      "vaishnava": [
+        {
+          "file": "08_amalaki/vaishnava/amalaki_vaishnava_01_vishnu-appears-at-amalaki.webp",
+          "caption": {
+            "bn": "প্রথম আমলকী গাছের পাশে শ্রীবিষ্ণু ঋষিদের দর্শন দিচ্ছেন",
+            "hi": "आँवले के पहले वृक्ष के पास श्रीविष्णु ऋषियों को दर्शन दे रहे हैं",
+            "en": "Beside the first Amalaki tree, Lord Vishnu appears before the sages"
+          }
+        },
+        {
+          "file": "08_amalaki/vaishnava/amalaki_vaishnava_05_first-tree-rises.webp",
+          "caption": {
+            "bn": "জন্ম নিয়েছে পৃথিবীর প্রথম গাছ, ফলভরা আমলকী",
+            "hi": "पृथ्वी का पहला वृक्ष, फलों से भरा आँवला, प्रकट हुआ है",
+            "en": "The world's first tree, a fruit-laden Amalaki, has come into being"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "08_amalaki/smarta/amalaki_smarta_01_divine-protector.webp",
+          "caption": {
+            "bn": "ঘুমন্ত রাজার শরীর থেকে দিব্য নারী বেরিয়ে শত্রুদের হটিয়ে দিচ্ছেন",
+            "hi": "सोते हुए राजा के शरीर से दिव्य नारी प्रकट होकर शत्रुओं को भगा रही हैं",
+            "en": "A divine woman emerges from the sleeping king and drives back his foes"
+          }
+        },
+        {
+          "file": "08_amalaki/smarta/amalaki_smarta_05_worship-of-amalaki.webp",
+          "caption": {
+            "bn": "একাদশীতে রাজা ও প্রজারা আমলকী গাছের পূজা করছেন",
+            "hi": "एकादशी पर राजा और प्रजा आँवले के वृक्ष की पूजा कर रहे हैं",
+            "en": "On Ekadashi, the king and his people worship the Amalaki tree"
+          }
+        }
+      ]
+    },
+    {
+      "key": "papamochani",
+      "folder": "09_papamochani",
+      "name": {
+        "bn": "পাপমোচনী একাদশী",
+        "hi": "पापमोचनी एकादशी",
+        "en": "Papamochani Ekadashi"
+      },
+      "match": [
+        "Papamocani Ekadasi",
+        "Papamochani"
+      ],
+      "vaishnava": [
+        {
+          "file": "09_papamochani/vaishnava/papamochani_vaishnava_01_freed-by-papamochani.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে মেধাবী ও মঞ্জুঘোষা দুজনেই মুক্ত হয়েছেন",
+            "hi": "व्रत के प्रभाव से मेधावी और मंजुघोषा दोनों मुक्त हुए",
+            "en": "By the vow, both Medhavi and Manjughosha are freed"
+          }
+        },
+        {
+          "file": "09_papamochani/vaishnava/papamochani_vaishnava_13_chyavana-prescribes.webp",
+          "caption": {
+            "bn": "পিতা চ্যবন পুত্রকে এই একাদশী পালন করতে বলছেন",
+            "hi": "पिता च्यवन पुत्र को यह एकादशी करने को कह रहे हैं",
+            "en": "Sage Chyavana tells his son to keep this Ekadashi"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "09_papamochani/smarta/papamochani_smarta_01_apsara-ascends.webp",
+          "caption": {
+            "bn": "শাপমুক্ত মঞ্জুঘোষা দিব্য রূপে স্বর্গে উঠছেন, মুনি মেধাবী দেখছেন",
+            "hi": "शापमुक्त मंजुघोषा दिव्य रूप में स्वर्ग जा रही हैं, मुनि मेधावी देख रहे हैं",
+            "en": "Freed from the curse, Manjughosha rises to heaven as Medhavi watches"
+          }
+        },
+        {
+          "file": "09_papamochani/smarta/papamochani_smarta_14_chyavanas-counsel.webp",
+          "caption": {
+            "bn": "পিতা চ্যবন পুত্রকে এই ব্রত পালন করতে বলছেন",
+            "hi": "पिता च्यवन पुत्र को यह व्रत करने को कह रहे हैं",
+            "en": "Sage Chyavana advises his son to keep this vow"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kamada",
+      "folder": "10_kamada",
+      "name": {
+        "bn": "কামদা একাদশী",
+        "hi": "कामदा एकादशी",
+        "en": "Kamada Ekadashi"
+      },
+      "match": [
+        "Kamada Ekadasi",
+        "Kamada"
+      ],
+      "vaishnava": [
+        {
+          "file": "10_kamada/vaishnava/kamada_vaishnava_01_lalit-freed.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে ললিত রাক্ষস-রূপ থেকে মুক্ত, পাশে ললিতা",
+            "hi": "व्रत के पुण्य से ललित राक्षस रूप से मुक्त हुए, पास में ललिता हैं",
+            "en": "By the vow, Lalit is freed from his demon form, with Lalita beside him"
+          }
+        },
+        {
+          "file": "10_kamada/vaishnava/kamada_vaishnava_12_lalita-fasts.webp",
+          "caption": {
+            "bn": "একাদশীতে ললিতা স্বামীর জন্য উপবাস করে প্রার্থনা করছেন",
+            "hi": "एकादशी पर ललिता पति के लिए उपवास कर प्रार्थना कर रही हैं",
+            "en": "On Ekadashi, Lalita fasts and prays for her husband"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "10_kamada/smarta/kamada_smarta_01_couple-in-vimana.webp",
+          "caption": {
+            "bn": "মুক্ত ললিত ও ললিতা বিমানে উঠছেন, ঋষ্যশৃঙ্গ আশীর্বাদ করছেন",
+            "hi": "मुक्त ललित और ललिता विमान में जा रहे हैं, ऋष्यशृंग आशीर्वाद दे रहे हैं",
+            "en": "Freed, Lalit and Lalita rise in a celestial chariot as Rishyashringa blesses them"
+          }
+        },
+        {
+          "file": "10_kamada/smarta/kamada_smarta_12_lalita-keeps-vow.webp",
+          "caption": {
+            "bn": "ললিতা একাদশীর উপবাস করে প্রার্থনা করছেন",
+            "hi": "ललिता एकादशी का उपवास कर प्रार्थना कर रही हैं",
+            "en": "Lalita keeps the Ekadashi fast and prays"
+          }
+        }
+      ]
+    },
+    {
+      "key": "varuthini",
+      "folder": "11_varuthini",
+      "name": {
+        "bn": "বরূথিনী একাদশী",
+        "hi": "वरूथिनी एकादशी",
+        "en": "Varuthini Ekadashi"
+      },
+      "match": [
+        "Varuthini Ekadasi",
+        "Varuthini"
+      ],
+      "vaishnava": [
+        {
+          "file": "11_varuthini/vaishnava/varuthini_vaishnava_01_varuthini-vigil.webp",
+          "caption": {
+            "bn": "একাদশীর রাতে ভক্তেরা জেগে মধুসূদনের পূজা ও কীর্তন করছেন",
+            "hi": "एकादशी की रात भक्त जागकर मधुसूदन की पूजा और कीर्तन कर रहे हैं",
+            "en": "On Ekadashi night, devotees stay awake in worship and kirtan of Madhusudana"
+          }
+        },
+        {
+          "file": "11_varuthini/vaishnava/varuthini_vaishnava_04_mandhata-to-heaven.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে রাজা মান্ধাতা বিমানে স্বর্গে যাচ্ছেন",
+            "hi": "व्रत के प्रभाव से राजा मांधाता विमान से स्वर्ग जा रहे हैं",
+            "en": "By the vow, King Mandhata travels to heaven in a celestial chariot"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "11_varuthini/smarta/varuthini_smarta_01_janardana-night-vigil.webp",
+          "caption": {
+            "bn": "একাদশীর রাতে পরিবার জেগে জনার্দনের পূজা ও ভজন করছেন",
+            "hi": "एकादशी की रात परिवार जागकर जनार्दन की पूजा और भजन कर रहा है",
+            "en": "On Ekadashi night, a family stays awake in worship of Janardana"
+          }
+        },
+        {
+          "file": "11_varuthini/smarta/varuthini_smarta_04_mandhata-ascends.webp",
+          "caption": {
+            "bn": "রাজা মান্ধাতা স্বর্গের দ্বারের দিকে উঠছেন",
+            "hi": "राजा मांधाता स्वर्ग के द्वार की ओर चढ़ रहे हैं",
+            "en": "King Mandhata ascends to the gates of heaven"
+          }
+        }
+      ]
+    },
+    {
+      "key": "mohini",
+      "folder": "12_mohini",
+      "name": {
+        "bn": "মোহিনী একাদশী",
+        "hi": "मोहिनी एकादशी",
+        "en": "Mohini Ekadashi"
+      },
+      "match": [
+        "Mohini Ekadasi",
+        "Mohini"
+      ],
+      "vaishnava": [
+        {
+          "file": "12_mohini/vaishnava/mohini_vaishnava_01_dhrishta-on-garuda.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে মুক্ত ধৃষ্টবুদ্ধি গরুড়ের পিঠে বৈষ্ণবলোকে যাচ্ছেন",
+            "hi": "व्रत के प्रभाव से मुक्त धृष्टबुद्धि गरुड़ पर बैठकर वैष्णवलोक जा रहे हैं",
+            "en": "Freed by the vow, Dhrishtabuddhi rides Garuda to the Lord's abode"
+          }
+        },
+        {
+          "file": "12_mohini/vaishnava/mohini_vaishnava_13_kaundinya-advises-mohini.webp",
+          "caption": {
+            "bn": "কৌণ্ডিন্য মুনি ধৃষ্টবুদ্ধিকে এই একাদশী করতে বলছেন",
+            "hi": "कौण्डिन्य मुनि धृष्टबुद्धि को यह एकादशी करने को कह रहे हैं",
+            "en": "Sage Kaundinya tells Dhrishtabuddhi to keep this Ekadashi"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "12_mohini/smarta/mohini_smarta_01_garuda-carries-freed.webp",
+          "caption": {
+            "bn": "মুক্ত ধৃষ্টবুদ্ধি গরুড়ের পিঠে বিষ্ণুলোকে যাচ্ছেন, কৌণ্ডিন্য আশীর্বাদ করছেন",
+            "hi": "मुक्त धृष्टबुद्धि गरुड़ पर सवार होकर विष्णुलोक जा रहे हैं, कौण्डिन्य आशीर्वाद दे रहे हैं",
+            "en": "Freed, Dhrishtabuddhi rides Garuda to Vishnu's abode as Kaundinya blesses him"
+          }
+        },
+        {
+          "file": "12_mohini/smarta/mohini_smarta_13_rishi-teaches-mohini.webp",
+          "caption": {
+            "bn": "কৌণ্ডিন্য মুনি ধৃষ্টবুদ্ধিকে এই একাদশী করতে বলছেন",
+            "hi": "कौण्डिन्य मुनि धृष्टबुद्धि को यह एकादशी करने को कह रहे हैं",
+            "en": "Sage Kaundinya tells Dhrishtabuddhi to keep this Ekadashi"
+          }
+        }
+      ]
+    },
+    {
+      "key": "apara",
+      "folder": "13_apara",
+      "name": {
+        "bn": "অপরা একাদশী",
+        "hi": "अपरा एकादशी",
+        "en": "Apara Ekadashi"
+      },
+      "match": [
+        "Apara Ekadasi",
+        "Apara"
+      ],
+      "vaishnava": [
+        {
+          "file": "13_apara/vaishnava/apara_vaishnava_01_trivikrama-worship.webp",
+          "caption": {
+            "bn": "একাদশীতে ভক্তেরা উপবাস করে ত্রিবিক্রমের পূজা করছেন",
+            "hi": "एकादशी पर भक्त उपवास कर त्रिविक्रम की पूजा कर रहे हैं",
+            "en": "On Ekadashi, devotees fast and worship Lord Trivikrama"
+          }
+        },
+        {
+          "file": "13_apara/vaishnava/apara_vaishnava_02_yudhishthira-asks-apara.webp",
+          "caption": {
+            "bn": "যুধিষ্ঠির শ্রীকৃষ্ণকে জ্যৈষ্ঠের কৃষ্ণপক্ষের একাদশীর কথা জিজ্ঞাসা করছেন",
+            "hi": "युधिष्ठिर श्रीकृष्ण से ज्येष्ठ कृष्ण पक्ष की एकादशी के बारे में पूछ रहे हैं",
+            "en": "Yudhishthira asks Sri Krishna about the Ekadashi of Jyeshtha's dark fortnight"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "13_apara/smarta/apara_smarta_01_trivikrama-shalagrama-puja.webp",
+          "caption": {
+            "bn": "একাদশীতে পরিবার উপবাস করে ত্রিবিক্রমের পূজা করছেন",
+            "hi": "एकादशी पर परिवार उपवास कर त्रिविक्रम की पूजा कर रहा है",
+            "en": "On Ekadashi, a family fasts and worships Lord Trivikrama"
+          }
+        },
+        {
+          "file": "13_apara/smarta/apara_smarta_02_yudhishthira-question-jyeshtha-dark.webp",
+          "caption": {
+            "bn": "যুধিষ্ঠির শ্রীকৃষ্ণকে জ্যৈষ্ঠের কৃষ্ণপক্ষের একাদশীর নাম জিজ্ঞাসা করছেন",
+            "hi": "युधिष्ठिर श्रीकृष्ण से ज्येष्ठ कृष्ण पक्ष की एकादशी का नाम पूछ रहे हैं",
+            "en": "Yudhishthira asks Sri Krishna the name of the Ekadashi of Jyeshtha's dark fortnight"
+          }
+        }
+      ]
+    },
+    {
+      "key": "nirjala",
+      "folder": "14_nirjala",
+      "name": {
+        "bn": "নির্জলা একাদশী",
+        "hi": "निर्जला एकादशी",
+        "en": "Nirjala Ekadashi"
+      },
+      "match": [
+        "Pandava Nirjala Ekadasi",
+        "Nirjala"
+      ],
+      "vaishnava": [
+        {
+          "file": "14_nirjala/vaishnava/nirjala_vaishnava_01_bhima-nirjala-night-worship.webp",
+          "caption": {
+            "bn": "একাদশীর রাতে ভীমসেন ত্রিবিক্রমের পূজা করছেন, মা কুন্তী দেখছেন",
+            "hi": "एकादशी की रात भीमसेन त्रिविक्रम की पूजा कर रहे हैं, माता कुंती देख रही हैं",
+            "en": "On Ekadashi night, Bhimasena worships Lord Trivikrama as Mother Kunti looks on"
+          }
+        },
+        {
+          "file": "14_nirjala/vaishnava/nirjala_vaishnava_06_bhima-pleads-one-vow.webp",
+          "caption": {
+            "bn": "একবেলা খেয়েও থাকতে পারেন না বলে ভীম একটিমাত্র ব্রত চাইছেন",
+            "hi": "एक समय भोजन करके भी न रह पाने के कारण भीम एक ही व्रत माँग रहे हैं",
+            "en": "Unable to live on even one meal a day, Bhima asks for a single vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "14_nirjala/smarta/nirjala_smarta_01_household-nirjala-vigil.webp",
+          "caption": {
+            "bn": "একাদশীর রাতে পরিবার উপবাস করে জেগে হরির পূজা করছেন",
+            "hi": "एकादशी की रात परिवार उपवास कर जागते हुए हरि की पूजा कर रहा है",
+            "en": "On Ekadashi night, a family fasts, keeps vigil and worships Hari"
+          }
+        },
+        {
+          "file": "14_nirjala/smarta/nirjala_smarta_06_bhima-trembles-asks.webp",
+          "caption": {
+            "bn": "ভীম কাঁপতে কাঁপতে একটিমাত্র ব্রতের কথা জানতে চাইছেন",
+            "hi": "भीम काँपते हुए एक ही व्रत के बारे में पूछ रहे हैं",
+            "en": "Trembling, Bhima asks to be told of a single vow"
+          }
+        }
+      ]
+    },
+    {
+      "key": "yogini",
+      "folder": "15_yogini",
+      "name": {
+        "bn": "যোগিনী একাদশী",
+        "hi": "योगिनी एकादशी",
+        "en": "Yogini Ekadashi"
+      },
+      "match": [
+        "Yogini Ekadasi",
+        "Yogini"
+      ],
+      "vaishnava": [
+        {
+          "file": "15_yogini/vaishnava/yogini_vaishnava_01_hemamali-healed-worship.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে রোগমুক্ত হেমমালী পূজা করছেন, মার্কণ্ডেয় আশীর্বাদ করছেন",
+            "hi": "व्रत के प्रभाव से रोगमुक्त हेममाली पूजा कर रहे हैं, मार्कण्डेय आशीर्वाद दे रहे हैं",
+            "en": "Healed by the vow, Hemamali worships as Markandeya blesses him"
+          }
+        },
+        {
+          "file": "15_yogini/vaishnava/yogini_vaishnava_13_markandeya-teaches-vow.webp",
+          "caption": {
+            "bn": "মার্কণ্ডেয় ঋষি হেমমালীকে এই ব্রতের উপদেশ দিচ্ছেন",
+            "hi": "मार्कण्डेय ऋषि हेममाली को इस व्रत का उपदेश दे रहे हैं",
+            "en": "Sage Markandeya teaches Hemamali this vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "15_yogini/smarta/yogini_smarta_01_hemamali-reunited.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে হেমমালী দিব্য রূপ পেয়ে স্ত্রীর সঙ্গে মিলিত হয়েছেন",
+            "hi": "व्रत के प्रभाव से हेममाली दिव्य रूप पाकर पत्नी से फिर मिले",
+            "en": "By the vow, Hemamali regains a divine form and is reunited with his wife"
+          }
+        },
+        {
+          "file": "15_yogini/smarta/yogini_smarta_13_vow-instruction.webp",
+          "caption": {
+            "bn": "মার্কণ্ডেয় ঋষি এই ব্রতের উপদেশ দিচ্ছেন",
+            "hi": "मार्कण्डेय ऋषि इस व्रत का उपदेश दे रहे हैं",
+            "en": "Sage Markandeya teaches this vow"
+          }
+        }
+      ]
+    },
+    {
+      "key": "shayani",
+      "folder": "16_shayani",
+      "name": {
+        "bn": "শয়নী একাদশী",
+        "hi": "शयनी एकादशी",
+        "en": "Shayani Ekadashi"
+      },
+      "match": [
+        "Sayana Ekadasi",
+        "Devshayani"
+      ],
+      "vaishnava": [
+        {
+          "file": "16_shayani/vaishnava/shayani_vaishnava_01_vishnu-sleeps-on-shesha.webp",
+          "caption": {
+            "bn": "একাদশীতে শ্রীবিষ্ণু ক্ষীরসাগরে শেষনাগের ওপর শয়ন করছেন",
+            "hi": "एकादशी पर श्रीविष्णु क्षीरसागर में शेषनाग पर शयन कर रहे हैं",
+            "en": "On this Ekadashi, Lord Vishnu reclines on Shesha in the ocean of milk"
+          }
+        },
+        {
+          "file": "16_shayani/vaishnava/shayani_vaishnava_08_bali-gives-the-gift.webp",
+          "caption": {
+            "bn": "রাজা বলি সংকল্পের জল বামনদেবের হাতে ঢেলে দান করছেন",
+            "hi": "राजा बलि संकल्प का जल वामनदेव के हाथ में डालकर दान कर रहे हैं",
+            "en": "King Bali pours the water of his vow into Lord Vamana's hand as a gift"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "16_shayani/smarta/shayani_smarta_01_rain-returns.webp",
+          "caption": {
+            "bn": "ব্রতের প্রভাবে মান্ধাতার রাজ্যে বৃষ্টি নেমেছে; রাজা ও প্রজারা আনন্দিত",
+            "hi": "व्रत के प्रभाव से मांधाता के राज्य में वर्षा हुई; राजा और प्रजा आनंदित हैं",
+            "en": "By the vow, rain falls on Mandhata's kingdom; the king and people rejoice"
+          }
+        },
+        {
+          "file": "16_shayani/smarta/shayani_smarta_11_angiras-teaches-vow.webp",
+          "caption": {
+            "bn": "অঙ্গিরা ঋষি রাজা মান্ধাতাকে এই একাদশীর ব্রতের উপদেশ দিচ্ছেন",
+            "hi": "अंगिरा ऋषि राजा मांधाता को इस एकादशी के व्रत का उपदेश दे रहे हैं",
+            "en": "Sage Angiras teaches King Mandhata this Ekadashi vow"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kamika",
+      "folder": "17_kamika",
+      "name": {
+        "bn": "কামিকা একাদশী",
+        "hi": "कामिका एकादशी",
+        "en": "Kamika Ekadashi"
+      },
+      "match": [
+        "Kamika Ekadasi",
+        "Kamika"
+      ],
+      "vaishnava": [
+        {
+          "file": "17_kamika/vaishnava/kamika_vaishnava_01_lord-pleased-with-tulsi.webp",
+          "caption": {
+            "bn": "তুলসী ও প্রদীপে পূজায় প্রসন্ন শ্রীহরি ভক্তকে দর্শন দিচ্ছেন",
+            "hi": "तुलसी और दीप से की गई पूजा से प्रसन्न श्रीहरि भक्त को दर्शन दे रहे हैं",
+            "en": "Pleased by worship with tulasi and lamps, Sri Hari appears to His devotee"
+          }
+        },
+        {
+          "file": "17_kamika/vaishnava/kamika_vaishnava_03_narada-asks-brahma-kamika.webp",
+          "caption": {
+            "bn": "নারদ ব্রহ্মাকে শ্রাবণের কৃষ্ণা একাদশীর কথা জিজ্ঞাসা করছেন",
+            "hi": "नारद ब्रह्मा से श्रावण कृष्ण एकादशी के बारे में पूछ रहे हैं",
+            "en": "Narada asks Lord Brahma about the Ekadashi of Shravana's dark fortnight"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "17_kamika/smarta/kamika_smarta_01_vishnu-blesses-family.webp",
+          "caption": {
+            "bn": "তুলসী ও প্রদীপে পূজায় প্রসন্ন ভগবান বিষ্ণু পরিবারকে আশীর্বাদ করছেন",
+            "hi": "तुलसी और दीप से की गई पूजा से प्रसन्न भगवान विष्णु परिवार को आशीर्वाद दे रहे हैं",
+            "en": "Pleased by worship with tulasi and lamps, Lord Vishnu blesses the family"
+          }
+        },
+        {
+          "file": "17_kamika/smarta/kamika_smarta_03_narada-before-pitamaha.webp",
+          "caption": {
+            "bn": "নারদ পিতামহ ব্রহ্মাকে শ্রাবণের একাদশীর কথা জিজ্ঞাসা করছেন",
+            "hi": "नारद पितामह ब्रह्मा से श्रावण की एकादशी के बारे में पूछ रहे हैं",
+            "en": "Narada asks Grandsire Brahma about the Ekadashi of Shravana"
+          }
+        }
+      ]
+    },
+    {
+      "key": "shravana_putrada",
+      "folder": "18_shravana_putrada",
+      "name": {
+        "bn": "শ্রাবণ পুত্রদা একাদশী",
+        "hi": "श्रावण पुत्रदा एकादशी",
+        "en": "Shravana Putrada Ekadashi"
+      },
+      "match": [
+        "Pavitropana Ekadasi",
+        "Shravana Putrada"
+      ],
+      "vaishnava": [
+        {
+          "file": "18_shravana_putrada/vaishnava/shravana_putrada_vaishnava_01_son-is-born.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে রাজা মহীজিৎ ও রানি পুত্রলাভ করেছেন",
+            "hi": "व्रत के पुण्य से राजा महीजित और रानी को पुत्र प्राप्त हुआ",
+            "en": "By the vow, King Mahijit and his queen are blessed with a son"
+          }
+        },
+        {
+          "file": "18_shravana_putrada/vaishnava/shravana_putrada_vaishnava_13_lomasha-teaches-putrada.webp",
+          "caption": {
+            "bn": "লোমশ মুনি প্রজাদের এই একাদশী ব্রতের উপদেশ দিচ্ছেন",
+            "hi": "लोमश मुनि प्रजा को इस एकादशी व्रत का उपदेश दे रहे हैं",
+            "en": "Sage Lomasha teaches the people this Ekadashi vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "18_shravana_putrada/smarta/shravana_putrada_smarta_01_queen-with-newborn.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে রানির কোলে পুত্র, রাজা আনন্দিত",
+            "hi": "व्रत के पुण्य से रानी की गोद में पुत्र, राजा आनंदित हैं",
+            "en": "By the vow, the queen holds her newborn son as the king rejoices"
+          }
+        },
+        {
+          "file": "18_shravana_putrada/smarta/shravana_putrada_smarta_13_sage-gives-the-vow.webp",
+          "caption": {
+            "bn": "লোমশ মুনি এই ব্রতের উপদেশ দিয়ে বলছেন, রাজার পুত্র হবে",
+            "hi": "लोमश मुनि इस व्रत का उपदेश देकर कह रहे हैं कि राजा को पुत्र होगा",
+            "en": "Sage Lomasha teaches this vow and foretells a son for the king"
+          }
+        }
+      ]
+    },
+    {
+      "key": "aja",
+      "folder": "19_aja",
+      "name": {
+        "bn": "অজা একাদশী",
+        "hi": "अजा एकादशी",
+        "en": "Aja Ekadashi"
+      },
+      "match": [
+        "Annada Ekadasi",
+        "Aja"
+      ],
+      "vaishnava": [
+        {
+          "file": "19_aja/vaishnava/aja_vaishnava_01_family-reunited.webp",
+          "caption": {
+            "bn": "একাদশীর প্রভাবে রাজা হরিশ্চন্দ্র স্ত্রী-পুত্রকে ফিরে পেয়েছেন",
+            "hi": "एकादशी के प्रभाव से राजा हरिश्चंद्र को पत्नी-पुत्र वापस मिले",
+            "en": "By the Ekadashi vow, King Harishchandra is reunited with his wife and son"
+          }
+        },
+        {
+          "file": "19_aja/vaishnava/aja_vaishnava_11_gautama-teaches-aja.webp",
+          "caption": {
+            "bn": "গৌতম মুনি হরিশ্চন্দ্রকে এই একাদশী ব্রতের উপদেশ দিচ্ছেন",
+            "hi": "गौतम मुनि हरिश्चंद्र को इस एकादशी व्रत का उपदेश दे रहे हैं",
+            "en": "Sage Gautama teaches Harishchandra this Ekadashi vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "19_aja/smarta/aja_smarta_01_king-regains-all.webp",
+          "caption": {
+            "bn": "একাদশীর প্রভাবে হরিশ্চন্দ্র রাজ্য, স্ত্রী ও পুত্র ফিরে পেয়েছেন",
+            "hi": "एकादशी के प्रभाव से हरिश्चंद्र को राज्य, पत्नी और पुत्र वापस मिले",
+            "en": "By the Ekadashi vow, Harishchandra regains his kingdom, wife and son"
+          }
+        },
+        {
+          "file": "19_aja/smarta/aja_smarta_11_advice-of-the-vow.webp",
+          "caption": {
+            "bn": "গৌতম মুনি হরিশ্চন্দ্রকে এই একাদশীর উপবাস ও জাগরণের উপদেশ দিচ্ছেন",
+            "hi": "गौतम मुनि हरिश्चंद्र को इस एकादशी के उपवास और जागरण का उपदेश दे रहे हैं",
+            "en": "Sage Gautama teaches Harishchandra the fast and vigil of this Ekadashi"
+          }
+        }
+      ]
+    },
+    {
+      "key": "parshva",
+      "folder": "20_parshva",
+      "name": {
+        "bn": "পার্শ্ব একাদশী",
+        "hi": "पार्श्व एकादशी",
+        "en": "Parshva Ekadashi"
+      },
+      "match": [
+        "Parsva Ekadasi",
+        "Parsva"
+      ],
+      "vaishnava": [
+        {
+          "file": "20_parshva/vaishnava/parshva_vaishnava_01_rain-returns.webp",
+          "caption": {
+            "bn": "একাদশীর প্রভাবে তিন বছর পর মান্ধাতার রাজ্যে বৃষ্টি নেমেছে",
+            "hi": "एकादशी के प्रभाव से तीन वर्ष बाद मांधाता के राज्य में वर्षा हुई",
+            "en": "By the Ekadashi vow, rain returns to Mandhata's kingdom after three years"
+          }
+        },
+        {
+          "file": "20_parshva/vaishnava/parshva_vaishnava_13_angiras-teaches-padma.webp",
+          "caption": {
+            "bn": "অঙ্গিরা ঋষি রাজা মান্ধাতাকে এই একাদশী ব্রতের উপদেশ দিচ্ছেন",
+            "hi": "अंगिरा ऋषि राजा मांधाता को इस एकादशी व्रत का उपदेश दे रहे हैं",
+            "en": "Sage Angiras teaches King Mandhata this Ekadashi vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "20_parshva/smarta/parshva_smarta_01_lord-turns-on-side.webp",
+          "caption": {
+            "bn": "এই একাদশীতে শেষশয্যায় শয়নরত শ্রীবিষ্ণু পাশ ফিরছেন",
+            "hi": "इस एकादशी पर शेषशय्या पर शयन कर रहे श्रीविष्णु करवट बदल रहे हैं",
+            "en": "On this Ekadashi, Lord Vishnu, resting on Shesha, turns onto His side"
+          }
+        },
+        {
+          "file": "20_parshva/smarta/parshva_smarta_10_three-steps-gift.webp",
+          "caption": {
+            "bn": "বামনদেব বলির কাছে তিন পা জমি চাইছেন, বলি দান করছেন",
+            "hi": "वामनदेव बलि से तीन पग भूमि माँग रहे हैं, बलि दान कर रहे हैं",
+            "en": "Lord Vamana asks Bali for three steps of land, and Bali grants it"
+          }
+        }
+      ]
+    },
+    {
+      "key": "indira",
+      "folder": "21_indira",
+      "name": {
+        "bn": "ইন্দিরা একাদশী",
+        "hi": "इंदिरा एकादशी",
+        "en": "Indira Ekadashi"
+      },
+      "match": [
+        "Indira Ekadasi",
+        "Indira"
+      ],
+      "vaishnava": [
+        {
+          "file": "21_indira/vaishnava/indira_vaishnava_01_father-on-garuda.webp",
+          "caption": {
+            "bn": "একাদশীর পুণ্যে রাজার পিতা গরুড়ে চড়ে হরির ধামে যাচ্ছেন",
+            "hi": "एकादशी के पुण्य से राजा के पिता गरुड़ पर सवार होकर हरिधाम जा रहे हैं",
+            "en": "By the Ekadashi vow, the king's father rides Garuda to the Lord's abode"
+          }
+        },
+        {
+          "file": "21_indira/vaishnava/indira_vaishnava_05_narada-descends.webp",
+          "caption": {
+            "bn": "আকাশ থেকে নারদ মুনি রাজসভায় নামছেন, রাজা হাতজোড় করে স্বাগত জানাচ্ছেন",
+            "hi": "आकाश से नारद मुनि राजसभा में उतर रहे हैं, राजा हाथ जोड़कर स्वागत कर रहे हैं",
+            "en": "Narada descends from the sky into the court as the king welcomes him"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "21_indira/smarta/indira_smarta_01_father-freed-on-garuda.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে রাজার পিতা গরুড়ে চড়ে হরির ধামে যাচ্ছেন",
+            "hi": "व्रत के पुण्य से राजा के पिता गरुड़ पर सवार होकर हरिधाम जा रहे हैं",
+            "en": "By the vow, the king's father rides Garuda to the Lord's abode"
+          }
+        },
+        {
+          "file": "21_indira/smarta/indira_smarta_05_narada-arrives-court.webp",
+          "caption": {
+            "bn": "নারদ মুনি আকাশ থেকে নামছেন, রাজা অর্ঘ্য দিয়ে স্বাগত জানাচ্ছেন",
+            "hi": "नारद मुनि आकाश से उतर रहे हैं, राजा अर्घ्य देकर स्वागत कर रहे हैं",
+            "en": "Narada descends from the sky as the king welcomes him with an offering"
+          }
+        }
+      ]
+    },
+    {
+      "key": "papankusha",
+      "folder": "22_papankusha",
+      "name": {
+        "bn": "পাপাঙ্কুশা একাদশী",
+        "hi": "पापांकुशा एकादशी",
+        "en": "Papankusha Ekadashi"
+      },
+      "match": [
+        "Pasankusa Ekadasi",
+        "Papankusha"
+      ],
+      "vaishnava": [
+        {
+          "file": "22_papankusha/vaishnava/papankusha_vaishnava_01_ancestors-rise.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে তিন কুলের পূর্বপুরুষেরা হরির ধামে যাচ্ছেন",
+            "hi": "व्रत के पुण्य से तीनों कुलों के पूर्वज हरिधाम जा रहे हैं",
+            "en": "By the vow, ancestors of three family lines ascend to the Lord's abode"
+          }
+        },
+        {
+          "file": "22_papankusha/vaishnava/papankusha_vaishnava_04_bowing-to-garudadhvaja.webp",
+          "caption": {
+            "bn": "ভক্ত গরুড়ধ্বজ ভগবানের মন্দিরের সামনে সাষ্টাঙ্গ প্রণাম করছেন",
+            "hi": "भक्त गरुड़ध्वज भगवान के मंदिर के सामने साष्टांग प्रणाम कर रहे हैं",
+            "en": "A devotee offers full prostration before the temple of Lord Garudadhvaja"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "22_papankusha/smarta/papankusha_smarta_01_ancestors-chariots-smarta.webp",
+          "caption": {
+            "bn": "ব্রতের পুণ্যে গৃহস্থের তিন কুলের পূর্বপুরুষেরা হরির ধামে যাচ্ছেন",
+            "hi": "व्रत के पुण्य से गृहस्थ के तीनों कुलों के पूर्वज हरिधाम जा रहे हैं",
+            "en": "By the vow, a householder's ancestors of three family lines ascend to the Lord's abode"
+          }
+        },
+        {
+          "file": "22_papankusha/smarta/papankusha_smarta_04_prostration-garuda-pillar.webp",
+          "caption": {
+            "bn": "গৃহস্থ গরুড়ধ্বজ ভগবানের মন্দিরের সামনে সাষ্টাঙ্গ প্রণাম করছেন",
+            "hi": "गृहस्थ गरुड़ध्वज भगवान के मंदिर के सामने साष्टांग प्रणाम कर रहे हैं",
+            "en": "A householder offers full prostration before the temple of Lord Garudadhvaja"
+          }
+        }
+      ]
+    },
+    {
+      "key": "rama",
+      "folder": "23_rama",
+      "name": {
+        "bn": "রমা একাদশী",
+        "hi": "रमा एकादशी",
+        "en": "Rama Ekadashi"
+      },
+      "match": [
+        "Rama Ekadasi",
+        "Rama"
+      ],
+      "vaishnava": [
+        {
+          "file": "23_rama/vaishnava/rama_vaishnava_01_reunited-in-divine-city.webp",
+          "caption": {
+            "bn": "একাদশীর পুণ্যে চন্দ্রভাগা দিব্য নগরে শোভনের সঙ্গে মিলিত হয়েছেন",
+            "hi": "एकादशी के पुण्य से चंद्रभागा दिव्य नगर में शोभन से मिल गई हैं",
+            "en": "By the merit of her Ekadashi vow, Chandrabhaga is reunited with Shobhana in a divine city"
+          }
+        },
+        {
+          "file": "23_rama/vaishnava/rama_vaishnava_07_shobhana-fasts-night.webp",
+          "caption": {
+            "bn": "দুর্বল শোভন উপবাসের সংকল্পে অটল; রাতে ভক্তেরা কীর্তন করছেন",
+            "hi": "दुर्बल शोभन उपवास के संकल्प पर अटल हैं; रात में भक्त कीर्तन कर रहे हैं",
+            "en": "Though weak, Shobhana holds firm to his fast as devotees sing at night"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "23_rama/smarta/rama_smarta_01_couple-in-heaven.webp",
+          "caption": {
+            "bn": "একাদশীর পুণ্যে চন্দ্রভাগা দিব্য নগরে শোভনের সঙ্গে মিলিত হয়েছেন",
+            "hi": "एकादशी के पुण्य से चंद्रभागा दिव्य नगर में शोभन से मिल गई हैं",
+            "en": "By the merit of her Ekadashi vow, Chandrabhaga meets Shobhana again in a divine city"
+          }
+        },
+        {
+          "file": "23_rama/smarta/rama_smarta_07_resolute-fast.webp",
+          "caption": {
+            "bn": "দুর্বল শোভন দৃঢ় সংকল্পে উপবাস করে রাতে প্রার্থনা করছেন",
+            "hi": "दुर्बल शोभन दृढ़ संकल्प से उपवास कर रात में प्रार्थना कर रहे हैं",
+            "en": "Though weak, Shobhana keeps his fast firmly and prays through the night"
+          }
+        }
+      ]
+    },
+    {
+      "key": "prabodhini",
+      "folder": "24_prabodhini",
+      "name": {
+        "bn": "প্রবোধিনী একাদশী",
+        "hi": "प्रबोधिनी एकादशी",
+        "en": "Prabodhini Ekadashi"
+      },
+      "match": [
+        "Utthana Ekadasi",
+        "Devutthana"
+      ],
+      "vaishnava": [
+        {
+          "file": "24_prabodhini/vaishnava/prabodhini_vaishnava_01_vishnu-awakens.webp",
+          "caption": {
+            "bn": "একাদশীতে শ্রীবিষ্ণু শেষশয্যা থেকে জেগে উঠে আশীর্বাদ করছেন",
+            "hi": "एकादशी पर श्रीविष्णु शेषशय्या से जागकर आशीर्वाद दे रहे हैं",
+            "en": "On this Ekadashi, Lord Vishnu awakens on Shesha and gives His blessing"
+          }
+        },
+        {
+          "file": "24_prabodhini/vaishnava/prabodhini_vaishnava_15_song-dance-puja.webp",
+          "caption": {
+            "bn": "একাদশীর রাতে ভক্তেরা গান, নৃত্য ও বাদ্যে মহাপূজা করছেন",
+            "hi": "एकादशी की रात भक्त गीत, नृत्य और वाद्य के साथ महापूजा कर रहे हैं",
+            "en": "On Ekadashi night, devotees offer grand worship with song, dance and music"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "24_prabodhini/smarta/prabodhini_smarta_01_vishnu-awakens-smarta.webp",
+          "caption": {
+            "bn": "একাদশীতে ভগবান বিষ্ণু শেষনাগের ওপর জেগে উঠে আশীর্বাদ করছেন",
+            "hi": "एकादशी पर भगवान विष्णु शेषनाग पर जागकर आशीर्वाद दे रहे हैं",
+            "en": "On this Ekadashi, Lord Vishnu awakens on Shesha and gives His blessing"
+          }
+        },
+        {
+          "file": "24_prabodhini/smarta/prabodhini_smarta_15_vigil-music-smarta.webp",
+          "caption": {
+            "bn": "একাদশীর রাতে গান-বাজনায় জাগরণ, ফুল-ফল-কর্পূরে পূজা",
+            "hi": "एकादशी की रात गीत-संगीत से जागरण, फूल-फल-कपूर से पूजा",
+            "en": "On Ekadashi night, devotees keep vigil with music and worship with flowers, fruits and camphor"
+          }
+        }
+      ]
+    },
+    {
+      "key": "padmini",
+      "folder": "25_padmini",
+      "name": {
+        "bn": "পদ্মিনী একাদশী",
+        "hi": "पद्मिनी एकादशी",
+        "en": "Padmini Ekadashi"
+      },
+      "match": [
+        "Padmini Ekadasi",
+        "Padmini"
+      ],
+      "vaishnava": [
+        {
+          "file": "25_padmini/vaishnava/padmini_vaishnava_01_hari-on-garuda-padmini.webp",
+          "caption": {
+            "bn": "পদ্মিনীর ব্রতে সন্তুষ্ট শ্রীহরি গরুড়ে চড়ে রানির সামনে এসেছেন",
+            "hi": "पद्मिनी के व्रत से प्रसन्न श्रीहरि गरुड़ पर सवार होकर रानी के सामने आए हैं",
+            "en": "Pleased by Padmini's vow, Sri Hari arrives on Garuda before the queen"
+          }
+        },
+        {
+          "file": "25_padmini/vaishnava/padmini_vaishnava_11_anasuya-advises.webp",
+          "caption": {
+            "bn": "অনসূয়া রানি পদ্মিনীকে একাদশী ব্রতের কথা বলছেন",
+            "hi": "अनसूया रानी पद्मिनी को एकादशी व्रत के बारे में बता रही हैं",
+            "en": "Anasuya tells Queen Padmini about the Ekadashi vow"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "25_padmini/smarta/padmini_smarta_01_keshava-on-garuda-padmini.webp",
+          "caption": {
+            "bn": "ব্রত পূর্ণ হতেই কেশব গরুড়ে চড়ে এসে পদ্মিনীকে বর দিচ্ছেন",
+            "hi": "व्रत पूर्ण होते ही केशव गरुड़ पर आकर पद्मिनी को वर दे रहे हैं",
+            "en": "As the vow is completed, Keshava arrives on Garuda and grants Padmini a boon"
+          }
+        },
+        {
+          "file": "25_padmini/smarta/padmini_smarta_10_anasuya-teaches.webp",
+          "caption": {
+            "bn": "অনসূয়া পদ্মিনীকে একাদশী ব্রতের বিধি বুঝিয়ে দিচ্ছেন",
+            "hi": "अनसूया पद्मिनी को एकादशी व्रत की विधि समझा रही हैं",
+            "en": "Anasuya explains the Ekadashi observance to Padmini"
+          }
+        }
+      ]
+    },
+    {
+      "key": "parama",
+      "folder": "26_parama",
+      "name": {
+        "bn": "পরমা একাদশী",
+        "hi": "परमा एकादशी",
+        "en": "Parama Ekadashi"
+      },
+      "match": [
+        "Parama Ekadasi",
+        "Parama"
+      ],
+      "vaishnava": [
+        {
+          "file": "26_parama/vaishnava/parama_vaishnava_01_prince-brings-gifts.webp",
+          "caption": {
+            "bn": "ব্রত শেষে রাজকুমার ধন ও গাভী নিয়ে দরিদ্র দম্পতির কুটিরে এসেছেন",
+            "hi": "व्रत के बाद राजकुमार धन और गायें लेकर गरीब दंपति की कुटिया में आए हैं",
+            "en": "After the vow, a prince brings wealth and cows to the poor couple's hut"
+          }
+        },
+        {
+          "file": "26_parama/vaishnava/parama_vaishnava_13_kaundinya-teaches-parama.webp",
+          "caption": {
+            "bn": "কৌণ্ডিন্য মুনি দরিদ্র দম্পতিকে এই একাদশীর কথা বলছেন",
+            "hi": "कौण्डिन्य मुनि गरीब दंपति को इस एकादशी के बारे में बता रहे हैं",
+            "en": "Sage Kaundinya tells the poor couple about this Ekadashi"
+          }
+        }
+      ],
+      "smarta": [
+        {
+          "file": "26_parama/smarta/parama_smarta_01_prince-arrives-smarta.webp",
+          "caption": {
+            "bn": "ব্রত শেষ হতেই রাজপুত্র দান নিয়ে দরিদ্র দম্পতির কাছে এসেছেন",
+            "hi": "व्रत पूरा होते ही राजकुमार दान लेकर गरीब दंपति के पास आए हैं",
+            "en": "As the vow ends, a prince arrives with gifts for the poor couple"
+          }
+        },
+        {
+          "file": "26_parama/smarta/parama_smarta_10_sage-teaches-parama.webp",
+          "caption": {
+            "bn": "কৌণ্ডিন্য মুনি দরিদ্র দম্পতিকে এই ব্রতের কথা বলছেন",
+            "hi": "कौण्डिन्य मुनि गरीब दंपति को इस व्रत के बारे में बता रहे हैं",
+            "en": "Sage Kaundinya tells the poor couple about this vow"
+          }
+        }
+      ]
+    }
+  ]
+}
